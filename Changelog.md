@@ -1,7 +1,3 @@
-# chat-analytics
-Data visualisation for WhatsApp conversations
-
-## Changelog
 ### Tuesday, 22 March 2016
 #### v0.0.1
 - Added punch card visualisation
